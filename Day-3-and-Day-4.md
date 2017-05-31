@@ -5,7 +5,7 @@ To interface TIVA board with Firebird V, we need level converters as the Firebir
 In this lab, we learned the output interfacing in tm4c123gh6pm and the basics of creating a project in Code Composer Studio. The tm4c123gh6pm has 3 inbuilt RGB LEDs connected to pin 1, pin 2 and pin 3 of the port F respectively. The aim of this lab was to switch on these LEDs in a sequence.
 
 * Lab 1:
-In this lab, we interfaced switches present  in tm4c123gh6pm. tm4c123gh6pm has two inbuilt switches connected to pin 0 and pin 4 of port F. The aim of this lab was to switch on the LEDs based on the state of the switches.
+In this lab, we interfaced switches present in tm4c123gh6pm. tm4c123gh6pm has two inbuilt switches connected to pin 0 and pin 4 of port F. The aim of this lab was to switch on the LEDs based on the state of the switches.
 
 Problems Faced:  
-Pin 0 of port F is a special purpose pin, hence it is locked. The switch 2 is connected to this pin. So the pin has to be unlocked before setting it as input pin
+Pin 0 of port F is a special purpose pin, hence it is locked. The switch 2 is connected to this pin. So the pin has to be unlocked before setting it as an input pin.
