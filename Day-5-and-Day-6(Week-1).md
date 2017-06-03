@@ -10,4 +10,8 @@ In this lab, we interface the ADC, UART and also temperature sensor present in t
 
 * LCD Interfacing:  
 LCD interfacing in TIVA is similar to other microcontrollers. Here the LCD is operated in 4-bit mode. We have used pins B0, B1, and B2 for controlling RS, RW and En pins of the LCD respectively. Pins B4, B5, B6, and B7 of TIVA are connected to D4, D5, D6 and D7 pins of the LCD respectively. We have also created a library for interfacing the LCD.
+  
+Problems Faced:  
+1. Even though we have used Complete Port B for interfacing the LCD, we cannot do the same for the final board due to a limited number of ADC pins available. So we decided to modify the library for the final board we have planned to use two different ports for the control and data pin.  
+
 
