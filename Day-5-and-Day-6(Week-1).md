@@ -8,3 +8,6 @@ This lab introduces the concept of Pulse Width Modulation(PWM). PWM, as the name
 * Lab 4:  
 In this lab, we interface the ADC, UART and also temperature sensor present in the TIVA launchpad. The tm4c123gh6pm has 2 ADCs with 12-bit resolution. The 2 ADCs can be operated independently. This lab is divided into two parts. In the first part, we have to interface the temperature sensor use ADC to convert this to digital value and display on the monitor using UART. The second part is simial to the first, but here we have to accept the reference temperature from the user. This value is sent to the microcontroller using UART. 
 
+* LCD Interfacing:  
+LCD interfacing in TIVA is similar to other microcontrollers. Here the LCD is operated in 4-bit mode. We have used pins B0, B1, and B2 for controlling RS, RW and En pins of the LCD respectively. Pins B4, B5, B6, and B7 of TIVA are connected to D4, D5, D6 and D7 pins of the LCD respectively. We have also created a library for interfacing the LCD.
+
